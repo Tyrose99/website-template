@@ -5,3 +5,7 @@ node_modules/
 *.mov
 *.MOV
 *-raw.mp4
+
+# Vercel link files (never upload)
+.vercel
+.env*

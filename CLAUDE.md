@@ -1,3 +1,20 @@
+## Project info
+At the top of every project's CLAUDE.md, keep this block always up to date:
+- Client / Business name: -
+- Folder: -
+- GitHub repo: -
+- Live Vercel URL: -
+- Custom domain: -
+- Plan: -
+- Status: -
+- Date started: -
+
+## How every change works (live editing)
+- Every change I ask for: make it, test on phone (390x844) and desktop (1440x900), commit with a clear message, push to main. Vercel auto-deploys, and the live site (Vercel link AND custom domain if connected) updates in about a minute.
+- For big or risky changes, only if I say "preview first": push to a new branch instead, give me the Vercel preview link, and merge into main only when I say "make it live".
+- After every change, update that client's row in ~/Websites/CLIENTS.md if anything changed (status, domain, plan).
+- Then tell me in 2-4 plain sentences what changed and to refresh the live link in about a minute.
+
 # Website Build Rules (read before every task)
 
 I'm Justin. I don't code. I paste prompts and you do all the work: build, test, commit, push. Explain what you did in short, plain language at the end of every task.
